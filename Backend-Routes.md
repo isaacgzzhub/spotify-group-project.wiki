@@ -2,11 +2,54 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## FauxComments
+## User Sign-Up
 
-* A logged in user may delete one of their own FauxComments, removing it from the list of visible FauxComments without causing a refresh/redirect.
+* description
 
-  * `DELETE /api/fauxcomments/:id`
+  * `POST /api/users`
+
+## User Login
+
+* description
+
+  * `POST /api/session`
+
+## Home
+
+* description
+
+  * `GET /api/`
+
+
+## Get all liked songs by current user
+
+* description
+
+  * `GET /api/session/liked-songs`
+
+## Get all liked albums by current user
+
+* description
+
+  * `GET /api/session/liked-albums`
+
+## Get all songs
+
+* description
+
+  * `GET /api/songs`
+
+## Upload a new song
+
+* description
+
+  * `POST /api/songs/upload-song`
+
+## Update an existing song
+
+* description
+
+  * `POST /api/songs/upload-song`
 
 ## FauxLikes
 
