@@ -74,6 +74,18 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `GET /api/liked-songs`
 
+## Like a song
+
+* description
+
+  * `POST /api/songs/:song-id/like`
+
+## Unlike a song
+
+* description
+
+  * `DELETE /api/songs/:song-id/like`
+
 ## Get all playlists
 
 * description
