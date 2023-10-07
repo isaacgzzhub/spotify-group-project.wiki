@@ -4,96 +4,96 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## User Sign-Up
 
-* description
+* A new user can signup to create an account
 
   * `POST /api/users`
 
 ## User Login
 
-* description
+* A signed up user can login to their account
 
   * `POST /api/session`
 
 ## Get all songs
 
-* description
+* Get all songs
 
   * `GET /api/songs`
 
-## Upload a new song
+## Create a new song
 
-* description
+* A logged in user can upload a new song
 
   * `POST /api/songs`
 
 ## Update an existing song
 
-* description
+* A logged in user can update their existing song
 
   * `POST /api/songs/upload-song`
 
 ## Delete an existing song
 
-* description
+* A logged in user can delete their existing song
 
   * `DELETE /api/songs/:song-id`
 
 ## Get all albums
 
-* description
+* Get all albums
 
   * `GET /api/albums`
 
 ## Create an album
 
-* description
+* A logged in user can create an album
 
   * `POST /api/albums`
 
 ## Update an existing album
 
-* description
+* A logged in user can update their existing album
 
   * `PUT /api/albums/:album-id`
 
 ## Delete an existing album
 
-* description
+* A logged in user can delete their existing album
 
   * `DELETE /api/albums/:album-id`
 
 ## Get all liked songs by current user
 
-* description
+* Get all songs liked by the logged in user
 
   * `GET /api/liked-songs`
 
 ## Like a song
 
-* description
+* A logged in user can like a song
 
   * `POST /api/songs/:song-id/like`
 
 ## Unlike a song
 
-* description
+* A logged in user can unlike a song
 
   * `DELETE /api/songs/:song-id/like`
 
 ## Get all playlists
 
-* description
+* A logged in user can get all their playlists
 
   * `GET /api/playlists`
 
 ## Create a playlist
 
-* description
+* A logged in user can create their own playlist
 
   * `POST /api/playlists`
 
-## DELETE a playlist
+## Delete a playlist
 
-* description
+* A logged in user can delete their playlist
 
   * `DELETE /api/playlists/:playlist-id`
