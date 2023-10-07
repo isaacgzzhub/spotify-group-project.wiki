@@ -164,3 +164,14 @@
     the top left corner of the page since it's ordered by most recently added / edited
     * Otherwise, I want to display errors at the top of the form if the user submits the form with errors.
   * I can remove a song from a playlist by clicking the remove from playlist option under the song in the specific playlist's page.
+
+### Delete an playlist
+
+* As a logged in user, I want to be able to delete my own existing playlist
+  * When I'm on the /playlists page, I want to be able to click the "delete" button under the playlist to delete the playlist and the songs in the playlist.
+  * When the delete playlist button is clicked, a modal pops up to confirm the action.  
+  * Once I click "Delete", on a successful submission, I shouldn't see the playlist nor the songs on the lists.
+  * If I click "Cancel" everything stays the same.
+    * Otherwise, I want to display errors at the top of the modal if the user submits the action with errors.
+    * If I click outside the modal the modal closes up and nothing happens.
+
