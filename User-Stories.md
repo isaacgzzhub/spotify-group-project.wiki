@@ -45,6 +45,6 @@
 
 * As a logged in user, I want to be able to view all of my recent songs
   * When I'm on the /songs page:
-    ** I want to see ten most recently added / liked songs
-       ** So that I can easily listen to my favorite songs
+    * I want to see ten most recently added / liked songs
+       * So that I can easily listen to my favorite songs
 
