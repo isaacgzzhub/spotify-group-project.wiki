@@ -67,3 +67,13 @@
   * Once I click "submit form", on a successful submission, I should be redirected back to the /songs page, and see the newly edited song appear in 
     the top left corner of the page since it's ordered by most recently added / edited
     * Otherwise, I want to display errors at the top of the form if the user submits the form with errors.
+
+### Delete a song
+
+* As a logged in user, I want to be able to delete my own existing song
+  * When I'm on the /songs page, I want to be able to click the "delete" button under the song to delete the song
+  * When the delete the song button is clicked, a modal pops up to confirm the action.  
+  * Once I click "Delete", on a successful submission, I shouldn't see the song on the list.
+  * If I click "Cancel" everything stays the same.
+    * Otherwise, I want to display errors at the top of the modal if the user submits the action with errors.
+    * If I click outside the modal the modal closes up and nothing happens.
