@@ -47,9 +47,11 @@
 * As a logged in user, I want to be able to view all songs ordered by most recently added
   * When I'm on the /songs page:
     * I want to see my ten most recently added songs, so that I can easily listen to these songs
+    * I want to click on a song to play it.
     * I want to see a button that lets me add it to a album like a dropdown.
     * I want to see a button that lets me edit the song.
     * I want to see a button that lets me delete the song.
+    * I want to see a heart button that lets me like the song.
 
 ### Upload Song
 
@@ -88,7 +90,10 @@
 * As a logged in user, I want to be able to view all albums ordered by most recently added
   * When I'm on the /albums page:
     * I want to see my ten most recently added albums, so that I can easily listen to these songs in the albums.
-    * If I click on the album I want to be able to see all the songs that are part of the album.
+    * If I click on the album I'll be redirected to the album's page
+  * When I'm on the /albums/:album-id page:
+    * I can see all the songs that are part of the album.
+    * I can click a song to play it.
 
 ### Create Album
 
@@ -99,6 +104,7 @@
     * Once I click "submit form", on a successful submission, I should be redirected back to the /albums page, and see the newly created album appear in 
       the top left corner of the page since it's ordered by most recently added
       * Otherwise, I want to display errors at the top of the form if the user submits the form with errors.
+      * To add songs to the album, I can click a button on the song that'll open a dropdown of my albums to add the song to.
 
 ### Update an existing album
 
@@ -109,6 +115,8 @@
   * Once I click "submit form", on a successful submission, I should be redirected back to the /albums page, and see the newly edited album appear in 
     the top left corner of the page since it's ordered by most recently added / edited
     * Otherwise, I want to display errors at the top of the form if the user submits the form with errors.
+  * I can remove a song from an album by clicking the remove from album option under the song in the specific album's page.
+
 
 ### Delete an album
 
@@ -119,3 +127,40 @@
   * If I click "Cancel" everything stays the same.
     * Otherwise, I want to display errors at the top of the modal if the user submits the action with errors.
     * If I click outside the modal the modal closes up and nothing happens.
+
+## Likes
+
+* As a logged in user, I want to be able to see the amount of likes on a specific song.
+* As a logged in user, I want to be able to like and unlike a song by pressing a button.
+
+## Playlists
+
+### Get Playlist
+
+* As a logged in user, I want to be able to view all of my playlists ordered by most recently added
+  * When I'm on the /playlists page:
+    * I want to see my ten most recently added playlists, so that I can easily listen to these songs in the playlists.
+    * If I click on the playlist, I'll be redirected to the playlist's page.
+  * When I'm on the /playlists/:playlist-id page:
+    * I can click the play button to play the album from the first song.
+    * I want to be able to see all the songs in the playlist.
+    * I want to be able to click a song to play it.
+
+### Create a playlist
+* As a logged in user, I want to be able to create a new playlist
+  * When I'm on the /playlist page, there will be a button showing "create playlist":
+    * When we click it, go to a different page (/playlists/create) and display a form that allows the user to give the playlist a title and an option to make it public/private.
+    * Once I click "submit form", on a successful submission, I should be redirected back to the /playlists page, and see the newly created playlist appear in 
+      the top left corner of the page since it's ordered by most recently added
+      * Otherwise, I want to display errors at the top of the form if the user submits the form with errors.
+      * To add songs to the playlist, I can click a button on the song that'll open a dropdown of my playlists to add the song to.
+
+### Edit a playlist
+* As a logged in user, I want to be able to edit my own existing playlist
+  * When I'm on the /playlists page, I want to be able to click the "update" button under the playlist to edit the playlist
+  * When the edit playlist button is clicked, we get redirected to a different page (/playlist/edit) which displays the same form as the upload playlist
+    form, but with the playlist details filled in already.  
+  * Once I click "submit form", on a successful submission, I should be redirected back to the /playlists page, and see the newly edited playlists appear in 
+    the top left corner of the page since it's ordered by most recently added / edited
+    * Otherwise, I want to display errors at the top of the form if the user submits the form with errors.
+  * I can remove a song from a playlist by clicking the remove from playlist option under the song in the specific playlist's page.
