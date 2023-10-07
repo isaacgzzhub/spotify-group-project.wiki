@@ -52,18 +52,18 @@
 
 * As a logged in user, I want to be able to upload a new song
   * When I'm on the /songs page, there will be a button showing "upload song":
-    * When we click it, go to a different page (/songs/create) and display a form that allows the user to give the song a title, artist, a url 
+    * When we click it, go to a different page (/songs/create) and display a form that allows the user to give the song a title, artist, an url 
     field to upload an MP3, etc. 
     * Once I click "submit form", on a successful submission, I should be redirected back to the /songs page, and see the newly uploaded song appear in 
     the top left corner of the page since it's ordered by most recently added
-      * Otherwise, I want to display errors at the top of the form if the user submits the form but there are errors.
+      * Otherwise, I want to display errors at the top of the form if the user submits the form with errors.
 
 ### Update an existing song
 
-* As a logged in user, I want to be able to edit a new song
+* As a logged in user, I want to be able to edit my own existing song
   * When I'm on the /songs page, I want to be able to click the "update" button under the song to edit the song
   * When the edit the song button is clicked, we get redirected to a different page (/songs/edit) which displays the same form as the upload song form, 
     but with the song details filled in already.  
   * Once I click "submit form", on a successful submission, I should be redirected back to the /songs page, and see the newly edited song appear in 
     the top left corner of the page since it's ordered by most recently added / edited
-    * Otherwise, I want to display errors at the top of the form if the user submits the form but there are errors.
+    * Otherwise, I want to display errors at the top of the form if the user submits the form with errors.
