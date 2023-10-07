@@ -35,5 +35,11 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * Users that are not logged in shouldn't be able to interact with the webpage. 
+    * I can log out of my account and be redirected to a page displaying the signup / login form.
       * So that I can easily log out to keep my information secure.
+
+## Songs
+
+* As a logged in user, I want to be able to view all of my recent songs
+
