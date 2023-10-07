@@ -47,15 +47,18 @@
 * As a logged in user, I want to be able to view all songs ordered by most recently added
   * When I'm on the /songs page:
     * I want to see my ten most recently added songs, so that I can easily listen to these songs
+    * I want to see a button that lets me add it to a album like a dropdown.
+    * I want to see a button that lets me edit the song.
+    * I want to see a button that lets me delete the song.
 
 ### Upload Song
 
 * As a logged in user, I want to be able to upload a new song
   * When I'm on the /songs page, there will be a button showing "upload song":
     * When we click it, go to a different page (/songs/create) and display a form that allows the user to give the song a title, artist, an url 
-    field to upload an MP3, etc. 
+      field to upload an MP3, etc. 
     * Once I click "submit form", on a successful submission, I should be redirected back to the /songs page, and see the newly uploaded song appear in 
-    the top left corner of the page since it's ordered by most recently added
+      the top left corner of the page since it's ordered by most recently added
       * Otherwise, I want to display errors at the top of the form if the user submits the form with errors.
 
 ### Update an existing song
@@ -82,21 +85,21 @@
 
 ### Get Albums
 
-* As a logged in user, I want to be able to view all songs ordered by most recently added
-  * When I'm on the /songs page:
-    * I want to see my ten most recently added songs, so that I can easily listen to these songs
+* As a logged in user, I want to be able to view all albums ordered by most recently added
+  * When I'm on the /albums page:
+    * I want to see my ten most recently added albums, so that I can easily listen to these songs in the albums.
 
-### Upload Song
+### Create Album
 
-* As a logged in user, I want to be able to upload a new song
-  * When I'm on the /songs page, there will be a button showing "upload song":
-    * When we click it, go to a different page (/songs/create) and display a form that allows the user to give the song a title, artist, an url 
-    field to upload an MP3, etc. 
-    * Once I click "submit form", on a successful submission, I should be redirected back to the /songs page, and see the newly uploaded song appear in 
-    the top left corner of the page since it's ordered by most recently added
+* As a logged in user, I want to be able to create a new album
+  * When I'm on the /albums page, there will be a button showing "create album":
+    * When we click it, go to a different page (/albums/create) and display a form that allows the user to give the album a title, artist and image's 
+      url.
+    * Once I click "submit form", on a successful submission, I should be redirected back to the /albums page, and see the newly created album appear in 
+      the top left corner of the page since it's ordered by most recently added
       * Otherwise, I want to display errors at the top of the form if the user submits the form with errors.
 
-### Update an existing song
+### Update an existing album
 
 * As a logged in user, I want to be able to edit my own existing song
   * When I'm on the /songs page, I want to be able to click the "update" button under the song to edit the song
