@@ -23,6 +23,7 @@
   * When I enter invalid data on the log-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
+* After a successful log in, I'd like to go to the landing page, which will consist of: a list of albums, songs, recently played, and liked songs. 
 
 ### Demo User
 
@@ -45,6 +46,6 @@
 
 * As a logged in user, I want to be able to view all of my recent songs
   * When I'm on the /songs page:
-    * I want to see ten most recently added / liked songs
+    * I want to see my ten most recently added songs
        * So that I can easily listen to my favorite songs
 
