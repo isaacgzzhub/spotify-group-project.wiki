@@ -14,12 +14,6 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `POST /api/session`
 
-## Home
-
-* description
-
-  * `GET /api/`
-
 ## Get all songs
 
 * description
