@@ -20,19 +20,6 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `GET /api/`
 
-
-## Get all liked songs by current user
-
-* description
-
-  * `GET /api/session/liked-songs`
-
-## Get all liked albums by current user
-
-* description
-
-  * `GET /api/session/liked-albums`
-
 ## Get all songs
 
 * description
@@ -43,7 +30,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * description
 
-  * `POST /api/songs/upload-song`
+  * `POST /api/songs`
 
 ## Update an existing song
 
@@ -51,11 +38,56 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `POST /api/songs/upload-song`
 
-## FauxLikes
+## Delete an existing song
 
-* A logged in user can FauxLike or FauxUnlike a FauxTweet or FauxComment with visible confirmation without causing a refresh/redirect.
-  
-  * `POST /api/fauxtweets/:id/likes`
-  * `POST /api/fauxcomments/:id/likes`
-  * `DELETE /api/fauxtweets/:id/likes`
-  * `DELETE /api/fauxcomments/:id/likes`
+* description
+
+  * `DELETE /api/songs/:song-id`
+
+## Get all albums
+
+* description
+
+  * `GET /api/albums`
+
+## Create an album
+
+* description
+
+  * `POST /api/albums`
+
+## Update an existing album
+
+* description
+
+  * `PUT /api/albums/:album-id`
+
+## Delete an existing album
+
+* description
+
+  * `DELETE /api/albums/:album-id`
+
+## Get all liked songs by current user
+
+* description
+
+  * `GET /api/liked-songs`
+
+## Get all playlists
+
+* description
+
+  * `GET /api/playlists`
+
+## Create a playlist
+
+* description
+
+  * `POST /api/playlists`
+
+## DELETE a playlist
+
+* description
+
+  * `DELETE /api/playlists/:playlist-id`
