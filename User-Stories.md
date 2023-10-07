@@ -23,7 +23,7 @@
   * When I enter invalid data on the log-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
-* After a successful log in, I'd like to go to the landing page, which will consist of: a list of albums, songs, recently played, and liked songs. 
+* After a successful log in, I'd like to go to the landing page, which will consist of: a list of albums, songs, recently played, and liked songs.
 
 ### Demo User
 
@@ -44,8 +44,16 @@
 
 ### Get Songs
 
-* As a logged in user, I want to be able to view all of my recent songs
+* As a logged in user, I want to be able to view all songs ordered by most recently added
   * When I'm on the /songs page:
-    * I want to see my ten most recently added songs
-       * So that I can easily listen to my favorite songs
+    * I want to see my ten most recently added songs, so that I can easily listen to these songs
+
+### Upload Song
+
+* As a logged in user, I want to be able to upload a new song
+  * When I'm on the /songs page, there will be a button showing "upload song":
+    * When we click it, go to a different page (/songs/create) and display a form that allows the user to give the song a title, artist, a url 
+    field to upload an MP3, etc. 
+    * Once I click "submit form", I should be redirected back to the /songs page, and see the newly uploaded song appear in the top left corner of the 
+    page since it's ordered by most recently added
 
