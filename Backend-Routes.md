@@ -34,7 +34,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user can update their existing song
 
-  * `POST /api/songs/upload-song`
+  * `PUT /api/songs/:song-id`
 
 ### Delete an existing song
 
